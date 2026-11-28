@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DepartmentApi/DepartmentApi.csproj" />
+  <Project Path="EmployeeAspire.ApiService/EmployeeAspire.ApiService.csproj" />
+  <Project Path="EmployeeAspire.AppHost/EmployeeAspire.AppHost.csproj" />
+  <Project Path="EmployeeAspire.ServiceDefaults/EmployeeAspire.ServiceDefaults.csproj" />
+  <Project Path="EmployeeAspire.Web/EmployeeAspire.Web.csproj" />
+</Solution>
